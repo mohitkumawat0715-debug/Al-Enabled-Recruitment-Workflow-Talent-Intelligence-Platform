@@ -123,10 +123,3 @@ pnpm test
 
 ---
 
-## Interview Talking Points
-
-1. **Normalized Schema & Funnel Analytics:** Separate `Company` and `StageHistory` tables prevent string typos and let us compute true monotonic funnel conversion and `avgTimeToResponseDays` accurately.
-2. **Security by Default:** JWTs are stored in `httpOnly` cookies (mitigating XSS token theft), passwords use `bcrypt`, global `ValidationPipe` strips unknown fields, and every query scopes by `userId`.
-3. **Reliable Background Jobs (BullMQ + Redis):** Reminders are persisted in Redis delayed sorted sets (survive restarts, support retries & cancellation) instead of fragile in-memory timers, and export standard `.ics` calendar files.
-4. **Decoupled Optional NLP Microservice (FastAPI):** Keeps CPU/text processing out of Node's event loop, allows independent scaling, and degrades gracefully if disabled.
-5. **Production Hardening:** S3-compatible MinIO storage with 1-hour presigned URLs (no private bucket exposure), partial-success CSV import, PWA offline caching, automated unit/UI tests, and single-command Docker Compose deployment.
