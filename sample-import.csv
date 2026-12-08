@@ -1,0 +1,6 @@
+Company,Role,JobLink,Location,Salary,Stage,Notes,AppliedDate
+Stripe,Full Stack Engineer,https://stripe.com/jobs/listing/full-stack,Bengaluru,35-45 LPA,INTERVIEW,"Recruiter call done, next round is System Design",2026-11-20
+Atlassian,Backend Engineer,https://www.atlassian.com/company/careers/backend,Remote,32-40 LPA,OA,HackerRank OA link received,2026-11-25
+Razorpay,SDE-2 Backend,https://razorpay.com/jobs/sde2,Bengaluru,28-35 LPA,APPLIED,Applied via referral from Arjun,2026-12-01
+Vercel,Software Engineer,https://vercel.com/careers/swe,Remote,$140k-$165k,OFFER,Final round cleared!,2026-11-10
+BrokenRow,,not-a-valid-url,Delhi,20 LPA,INVALID_STAGE,This row intentionally fails validation,2026-12-02

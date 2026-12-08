@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.next/
+.env
+apps/api/.env
+apps/web/.env.local
+*.log
+.DS_Store
+apps/api/generated-ics/
+*.db
+*.db-journal
